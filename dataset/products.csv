@@ -1,0 +1,21 @@
+product_id,product_name,category,list_price
+1,Wireless Earbuds,Electronics,59.99
+2,Smart Watch Classic,Electronics,129.0
+3,Bluetooth Speaker Lite,Electronics,45.5
+4,USB-C Charger Lite,Electronics,19.99
+5,Air Fryer,Home & Kitchen,89.0
+6,Coffee Grinder Lite,Home & Kitchen,34.5
+7,Non-stick Pan Set,Home & Kitchen,62.0
+8,Food Storage Set Lite,Home & Kitchen,24.99
+9,Denim Jacket,Fashion,74.0
+10,Running Shoes,Fashion,98.0
+11,Leather Belt Classic,Fashion,29.0
+12,Cotton T-Shirt Pro,Fashion,15.0
+13,Face Serum,Beauty,27.5
+14,Hair Dryer Plus,Beauty,52.0
+15,Sunscreen SPF50 Classic,Beauty,18.0
+16,Body Lotion Classic,Beauty,12.75
+17,Yoga Mat Pro,Sports,25.0
+18,Dumbbell Pair Lite,Sports,49.99
+19,Water Bottle Lite,Sports,16.0
+20,Resistance Bands,Sports,21.0
